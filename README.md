@@ -1,3 +1,6 @@
+<img width="1465" height="834" alt="homepage-preview" src="https://github.com/user-attachments/assets/dea67d90-6c20-47b4-bfea-9da54f17130e" />
+<img width="1467" height="829" alt="whippanpage-preview" src="https://github.com/user-attachments/assets/a0d5afb8-d7e0-4423-af06-4935594c5f6e" />
+
 # Film Techniques Guide
 
 An open-source, comprehensive reference website documenting camera movements, shot types, lighting setups, and filmmaking techniques for film students, educators, and independent directors.
@@ -24,5 +27,3 @@ Contributions from filmmakers, cinematographers, educators, and developers are w
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
-<img width="1465" height="834" alt="homepage-preview" src="https://github.com/user-attachments/assets/dea67d90-6c20-47b4-bfea-9da54f17130e" />
-<img width="1467" height="829" alt="whippanpage-preview" src="https://github.com/user-attachments/assets/a0d5afb8-d7e0-4423-af06-4935594c5f6e" />
