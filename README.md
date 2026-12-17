@@ -15,7 +15,7 @@ What's Inside
 How to View Locally
 
 1. Clone or download this repository.
-2. Open Home.dc.html in any web browser.
+2. Open index.html in any web browser.
 
 Contributing
 
